@@ -85,7 +85,7 @@ def choice04():
 
 choix_possibles.append(choice04)
 def choice05():
-    print("Que signifie un panneau octogonal rouge comportant le mot "STOP" ?")
+    print("Que signifie un panneau octogonal rouge comportant le mot STOP ?")
     print("A) Céder le passage uniquement si un véhicule approche de la gauche.")
     print("B) Ralentir fortement et passer si la voie est libre sans obligation d'arrêt total.")
     print("C) S'arrêter obligatoirement et céder le passage aux usagers circulant sur l'autre route, même si elle semble déserte.")
@@ -108,9 +108,9 @@ def choice06():
     print("D) Le premier véhicule arrivé à la hauteur de l'insertion.")
     choix = input("quel choix est ce que tu choisis ?: ")
     if choix == "A" or choix == "C" or choix == "D":
-        print("faux, • Explication : Correct ! Le panneau "Cédez le passage" à l'entrée impose de laisser la priorité à ceux qui sont déjà engagés sur l'anneau.")
+        print("faux, • Explication : Correct ! Le panneau Cédez le passage à l'entrée impose de laisser la priorité à ceux qui sont déjà engagés sur l'anneau.")
     elif choix == "B":
-        print("vrai, • Explication : Correct ! Le panneau "Cédez le passage" à l'entrée impose de laisser la priorité à ceux qui sont déjà engagés sur l'anneau.")
+        print("vrai, • Explication : Correct ! Le panneau Cédez le passage à l'entrée impose de laisser la priorité à ceux qui sont déjà engagés sur l'anneau.")
     else:
         print("réponse invalide")
         choice06()
