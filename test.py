@@ -1,5 +1,7 @@
 import random
 
+choix_possibles = []
+
 #ensemble des questions
 
 def choice00():
@@ -16,6 +18,8 @@ def choice00():
     else:
         print("réponse invalide")
         choice00()
+
+choix_possibles.append(choice00)
 def choice01():
     print("Sur une autoroute en Belgique (hors signalisation spécifique), quelle est la vitesse maximale autorisée pour une voiture particulière ?")
     print("A) 100 km/h")
@@ -30,6 +34,8 @@ def choice01():
     else:
         print("réponse invalide")
         choice01()
+
+choix_possibles.append(choice01)
 def choice02():
     print("Quel est le taux d'alcoolémie maximal (dans l'air expiré) toléré pour un conducteur ordinaire en Belgique ?")
     print("A) 0,22 mg d'alcool par litre d'air expiré")
@@ -44,6 +50,8 @@ def choice02():
     else:
         print("réponse invalide")
         choice02()
+
+choix_possibles.append(choice02)
 def choice03():
     print("À quelle distance minimale d'un carrefour est-il interdit de s'arrêter ou de stationner (sauf signalisation contraire) ?")
     print("A) 10 mètres")
@@ -58,6 +66,8 @@ def choice03():
     else:
         print("réponse invalide")
         choice03()
+
+choix_possibles.append(choice03)
 def choice04():
     print("Lequel de ces équipements est obligatoirement présent à bord d'une voiture particulière immatriculée en Belgique ?")
     print("A) Une corde de remorquage")
@@ -72,6 +82,8 @@ def choice04():
     else:
         print("réponse invalide")
         choice04()
+
+choix_possibles.append(choice04)
 def choice05():
     print("Que signifie un panneau octogonal rouge comportant le mot "STOP" ?")
     print("A) Céder le passage uniquement si un véhicule approche de la gauche.")
@@ -86,6 +98,8 @@ def choice05():
     else:
         print("réponse invalide")
         choice05()
+
+choix_possibles.append(choice05)
 def choice06():
     print("À un carrefour giratoire muni du signal B1 (Cédez le passage) à l'entrée, qui a priorité ?")
     print("A) Les conducteurs qui s'engagent dans le rond-point en venant de droite.")
@@ -100,6 +114,8 @@ def choice06():
     else:
         print("réponse invalide")
         choice06()
+
+choix_possibles.append(choice06)
 def choice07():
     print("Sur une autoroute à trois bandes de circulation, par quelle bande devez-vous circuler normalement ?")
     print("A) La bande du milieu pour rouler à vitesse constante.")
@@ -114,6 +130,8 @@ def choice07():
     else:
         print("réponse invalide")
         choice07()
+
+choix_possibles.append(choice07)
 def choice08():
     print("À l'approche d'un passage pour piétons, que devez-vous faire si un piéton montre clairement l'intention de traverser ?")
     print("A) Klaxonner pour lui indiquer de patienter.")
@@ -128,6 +146,8 @@ def choice08():
     else:
         print("réponse invalide")
         choice08()
+
+choix_possibles.append(choice08)
 def choice09():
     print("Quelle est la vitesse maximale autorisée par défaut en agglomération en Région de Bruxelles-Capitale, sauf indication contraire par des panneaux ?")
     print("A) 50 km/h")
@@ -143,15 +163,18 @@ def choice09():
         print("réponse invalide")
         choice09()
 
-#Le choix des questions
+choix_possibles.append(choice09)
 
-choix_possibles = [choice01,choice02]
-question01 = random.choice(choix_possibles)
-del choix_possibles[choix_possibles.index(question01)]
-question02 = random.choice(choix_possibles)
-del choix_possibles[choix_possibles.index(question02)]
+
+#Le choix des questions
+question = []
+
+while choix_possibles != []:
+    question_choised = random.choice(choix_possibles)
+    question.append(question_choised)
+    del choix_possibles[choix_possibles.index(question_choised)]
 
 #execution des questions
 
-question01()
-question02()
+for Q in question:
+    Q()

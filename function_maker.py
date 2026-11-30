@@ -18,6 +18,7 @@ with open('question sur le code de la route.txt', 'r', encoding = 'utf-8') as f:
         print("vrai, {paquet[9]}")
     else:
         print("réponse invalide")
-        choice0{u}()\n""")
+        choice0{u}()\n
+choix_possibles.append(choice0{u})\n""")
                 u += 1
                 paquet = []
